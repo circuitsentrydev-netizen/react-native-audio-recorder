@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Voice Journal",
+    "slug": "voice-journal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Voice Journal needs microphone access to record your voice notes."
+      }
+    },
+    "android": {
+      "permissions": ["android.permission.RECORD_AUDIO"],
+      "package": "com.circuitsentry.voicejournal"
+    },
+    "plugins": ["expo-audio"]
+  }
+}
