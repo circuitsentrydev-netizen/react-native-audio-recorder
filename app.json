@@ -13,9 +13,14 @@
       }
     },
     "android": {
-      "permissions": ["android.permission.RECORD_AUDIO"],
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
       "package": "com.circuitsentry.voicejournal"
     },
-    "plugins": ["expo-audio"]
+    "plugins": [
+      "expo-audio",
+      "expo-asset"
+    ]
   }
 }
